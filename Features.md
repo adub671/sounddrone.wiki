@@ -20,3 +20,4 @@
 * Users can follow other people
 * Users can repost
 * Users can like playlists
+* Users can upload their own tracks (super bonus)

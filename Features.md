@@ -14,3 +14,9 @@
 * Users can **r**ead or view any playlist
 * Users can **u**pdate their playlist (i.e add song / delete songs)
 * Users can **d**elete their playlists
+
+# Bonus
+* Users can like songs
+* Users can follow other people
+* Users can repost
+* Users can like playlists
